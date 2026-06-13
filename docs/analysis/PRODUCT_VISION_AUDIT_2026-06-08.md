@@ -1,5 +1,7 @@
 # Product vision audit - 2026-06-08
 
+> **English Note**: This is an internal product vision audit document written in Vietnamese. It evaluates the current MVP implementation against the core vision and roadmap, validating database constraints, RLS policies, testing suites, and feature boundaries.
+
 ## Verdict
 
 Website hiện đã đúng phần lõi của vision ở phạm vi đã duyệt: sinh viên có cổng tập trung để xem/lọc hoạt động, lưu hoạt động, đăng ký, xem hoạt động đã đăng ký/tham gia, tự lưu minh chứng cá nhân; admin có CRUD thủ công, assisted import dạng paste-to-draft ở local prototype, và reviewer có review minh chứng ở phạm vi nhỏ. Không phát hiện code runtime triển khai Facebook crawler/scraping, QR/check-in, điểm rèn luyện chính thức, export, hay service-role runtime.
@@ -59,7 +61,8 @@ Các phần chưa đủ scope để implement ngay: Phase 4 organization portal,
 
 - `pnpm typecheck`: pass.
 - `pnpm lint`: pass.
-- `pnpm test`: pass, 122/122 tests.
+- `pnpm test`: pass, 224/224 tests.
 - `pnpm build`: pass.
 - `pnpm test:e2e`: pass, 36/36 tests across chromium and mobile-chrome.
 - `pnpm supabase:smoke`: pass after approved Docker escalation.
+

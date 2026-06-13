@@ -1,0 +1,2 @@
+-- This is an optional seed file for the local Supabase database reset.
+-- Add initial data or schema patches if needed.

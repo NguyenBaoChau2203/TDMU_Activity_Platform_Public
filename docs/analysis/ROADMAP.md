@@ -151,7 +151,7 @@ Suggested task size:
 
 Status:
 
-- Local prototype started on 2026-06-06.
+- Complete (Local human-reviewed prototype).
 - Spec lives in `specs/003-assisted-import/`.
 - Current implementation is admin-only paste-and-review, localStorage-backed, rule-based, and not production source ingestion.
 

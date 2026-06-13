@@ -6,18 +6,21 @@
 
 ## Live Demo
 
-<!-- TODO: Add Vercel deployment URL after first deploy -->
-_Coming soon – see [Local Setup](#local-setup) to run the project locally._
+The application is deployed on Vercel and is fully functional:
+🔗 **[tdmu-activity-platform-public.vercel.app](https://tdmu-activity-platform-public.vercel.app)**
 
 ---
 
 ## Screenshots
 
-<!-- TODO: Add screenshots after first deploy -->
+### Public Activity Feed
+![Public Activity Feed](public/screenshots/public-feed.png)
 
-| Public Feed | Activity Detail | Admin Dashboard |
-|---|---|---|
-| _(coming soon)_ | _(coming soon)_ | _(coming soon)_ |
+### Activity Detail View
+![Activity Detail View](public/screenshots/activity-detail.png)
+
+### Admin Dashboard
+![Admin Dashboard](public/screenshots/admin-dashboard.png)
 
 ---
 
@@ -100,8 +103,8 @@ This project serves as a portfolio demonstration of a full-stack Next.js + Supab
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/tdmu-activity-platform.git
-cd tdmu-activity-platform
+git clone https://github.com/NguyenBaoChau2203/TDMU_Activity_Platform_Public.git
+cd TDMU_Activity_Platform_Public
 
 # 2. Install dependencies
 pnpm install --frozen-lockfile
@@ -132,10 +135,10 @@ Run the full validation suite before committing or deploying:
 ```bash
 pnpm typecheck      # TypeScript type checking
 pnpm lint           # ESLint
-pnpm test           # Unit tests (Vitest) — 224 tests, 33 files
+pnpm test           # Run unit tests and component assertions with Vitest
 pnpm build          # Next.js production build
-pnpm test:e2e       # Playwright end-to-end tests — 36 tests (Chromium + mobile-Chrome)
-pnpm supabase:smoke # Local DB/RLS/storage smoke assertions (requires Docker)
+pnpm test:e2e       # Run Playwright E2E integration tests (Chromium + mobile-Chrome)
+pnpm supabase:smoke # Run local DB, RLS, and storage smoke assertions (requires Docker)
 ```
 
 **Current status:** All checks passing as of 2026-06-13.
@@ -195,12 +198,26 @@ This is a **portfolio/MVP project** demonstrating a production-quality architect
 
 ---
 
+## Author
+
+- **Nguyễn Bảo Châu**
+- Email: [Baochau1512v@gmail.com](mailto:Baochau1512v@gmail.com)
+- GitHub: [@NguyenBaoChau2203](https://github.com/NguyenBaoChau2203)
+
+---
+
 ## License
 
-This project is for educational and portfolio purposes.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
 ## Contributing
 
 This is a personal portfolio project. Issues and discussions are welcome.
+
+---
+
+## Vietnamese Note (Lưu ý dành cho nhà tuyển dụng)
+
+Dự án **TDMU Activity Platform** là nền tảng quản lý và tìm kiếm hoạt động ngoại khóa dành cho sinh viên trường Đại học Thủ Dầu Một (TDMU). Đây là sản phẩm portfolio cá nhân tập trung vào việc thể hiện kỹ năng phát triển ứng dụng Full-stack chuyên nghiệp với Next.js App Router, Supabase (PostgreSQL, Auth, Storage), cơ chế phân quyền Row Level Security (RLS) bảo mật cao, và quy trình kiểm thử tự động toàn diện (Vitest, Playwright, DB Smoke Checks).
