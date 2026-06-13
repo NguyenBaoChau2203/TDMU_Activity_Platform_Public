@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Poster Chiến dịch Chủ nhật xanh</title>
+  <desc id="desc">Poster mẫu cho hoạt động tình nguyện môi trường.</desc>
+  <rect width="960" height="540" fill="#14532d"/>
+  <rect x="60" y="60" width="840" height="420" rx="28" fill="#f0fdf4"/>
+  <path d="M650 360 C620 250 700 180 820 146 C860 260 770 340 650 360 Z" fill="#22c55e"/>
+  <path d="M710 372 C700 282 750 236 858 214 C872 308 804 362 710 372 Z" fill="#86efac"/>
+  <text x="96" y="154" fill="#14532d" font-family="Arial, sans-serif" font-size="48" font-weight="700">Chủ nhật xanh</text>
+  <text x="96" y="218" fill="#166534" font-family="Arial, sans-serif" font-size="32" font-weight="700">CLB Tình nguyện</text>
+  <text x="96" y="298" fill="#334155" font-family="Arial, sans-serif" font-size="25">Vệ sinh khuôn viên · Trồng cây</text>
+  <text x="96" y="358" fill="#475569" font-family="Arial, sans-serif" font-size="22">08/06/2026 · Khuôn viên TDMU</text>
+  <rect x="96" y="400" width="270" height="52" rx="26" fill="#16a34a"/>
+  <text x="124" y="434" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="700">Điểm tham khảo</text>
+</svg>

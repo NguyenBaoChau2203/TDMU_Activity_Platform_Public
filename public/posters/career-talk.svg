@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Poster Talkshow CV và phỏng vấn</title>
+  <desc id="desc">Poster mẫu cho hoạt động hướng nghiệp.</desc>
+  <rect width="960" height="540" fill="#1e293b"/>
+  <rect x="58" y="58" width="844" height="424" rx="24" fill="#ffffff"/>
+  <rect x="638" y="118" width="210" height="272" rx="22" fill="#e0f2fe"/>
+  <rect x="678" y="160" width="130" height="16" rx="8" fill="#0284c7"/>
+  <rect x="678" y="204" width="104" height="12" rx="6" fill="#38bdf8"/>
+  <rect x="678" y="234" width="132" height="12" rx="6" fill="#7dd3fc"/>
+  <rect x="678" y="264" width="92" height="12" rx="6" fill="#bae6fd"/>
+  <text x="96" y="146" fill="#0f172a" font-family="Arial, sans-serif" font-size="44" font-weight="700">CV &amp; Phỏng vấn</text>
+  <text x="96" y="204" fill="#0369a1" font-family="Arial, sans-serif" font-size="34" font-weight="700">Thực tập</text>
+  <text x="96" y="286" fill="#334155" font-family="Arial, sans-serif" font-size="25">Portfolio · Kỹ năng phỏng vấn · Doanh nghiệp</text>
+  <text x="96" y="348" fill="#475569" font-family="Arial, sans-serif" font-size="22">12/06/2026 · Hội trường 2</text>
+</svg>

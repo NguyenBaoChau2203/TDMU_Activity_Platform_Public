@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Poster Giải bóng đá sinh viên</title>
+  <desc id="desc">Poster mẫu cho giải bóng đá sinh viên hè 2026.</desc>
+  <rect width="960" height="540" fill="#0f766e"/>
+  <rect x="60" y="60" width="840" height="420" rx="28" fill="#ecfeff"/>
+  <circle cx="760" cy="270" r="92" fill="#ffffff" stroke="#0f172a" stroke-width="8"/>
+  <path d="M760 214 L812 252 L792 314 L728 314 L708 252 Z" fill="#0f172a"/>
+  <text x="96" y="150" fill="#0f172a" font-family="Arial, sans-serif" font-size="46" font-weight="700">Giải bóng đá</text>
+  <text x="96" y="210" fill="#0f766e" font-family="Arial, sans-serif" font-size="36" font-weight="700">Sinh viên hè 2026</text>
+  <text x="96" y="292" fill="#334155" font-family="Arial, sans-serif" font-size="25">Giao hữu giữa các khoa và CLB</text>
+  <text x="96" y="354" fill="#475569" font-family="Arial, sans-serif" font-size="22">20-28/06/2026 · Sân bóng TDMU</text>
+</svg>

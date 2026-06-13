@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Poster English Speaking Night</title>
+  <desc id="desc">Poster mẫu cho đêm giao lưu tiếng Anh.</desc>
+  <rect width="960" height="540" fill="#312e81"/>
+  <rect x="60" y="60" width="840" height="420" rx="28" fill="#faf5ff"/>
+  <circle cx="760" cy="210" r="92" fill="#ddd6fe"/>
+  <circle cx="810" cy="300" r="48" fill="#c4b5fd"/>
+  <text x="96" y="150" fill="#1e1b4b" font-family="Arial, sans-serif" font-size="44" font-weight="700">English Speaking Night</text>
+  <text x="96" y="210" fill="#6d28d9" font-family="Arial, sans-serif" font-size="34" font-weight="700">Campus Stories</text>
+  <text x="96" y="292" fill="#334155" font-family="Arial, sans-serif" font-size="25">Mini game · Group talk · Friendly practice</text>
+  <text x="96" y="354" fill="#475569" font-family="Arial, sans-serif" font-size="22">15/06/2026 · Không gian sinh viên</text>
+</svg>

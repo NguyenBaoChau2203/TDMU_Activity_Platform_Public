@@ -1,0 +1,28 @@
+# Acceptance Criteria
+
+- [x] Admin đã đăng nhập có thể mở trang assisted import.
+- [x] Public/student không thể mở trang assisted import.
+- [x] Admin paste một bài tiếng Việt hợp lệ và nhập source URL.
+- [x] Bấm `Phân tích nội dung` tạo suggestion có thể chỉnh sửa.
+- [x] Parser đề xuất title khi nội dung có dòng tiêu đề rõ.
+- [x] Parser đề xuất description/summary từ raw content.
+- [x] Parser đề xuất start time từ `dd/mm/yyyy`, `dd-mm-yyyy`, hoặc `ngày dd/mm/yyyy`.
+- [x] Parser đề xuất end time nếu bài có time range rõ.
+- [x] Parser đề xuất registration deadline khi có `hạn đăng ký`, `deadline`, `đăng ký trước`, hoặc `đến hết ngày`.
+- [x] Parser đề xuất location khi có `địa điểm`, `tại`, `hội trường`, `phòng`, hoặc `sân`.
+- [x] Parser đề xuất mode online/offline/hybrid theo rule đơn giản.
+- [x] Parser đề xuất registration URL từ Google Forms, `forms.gle`, hoặc link gần từ khóa `đăng ký`.
+- [x] Source URL do admin nhập được preserve trong suggestion.
+- [x] Parser đề xuất category hint tình nguyện -> `cat-volunteer`; mặc định cần review -> `cat-community`.
+- [x] Bài mơ hồ không crash.
+- [x] Thiếu ngày tạo warning review rõ ràng.
+- [x] Thiếu title hoặc location tạo warning review rõ ràng.
+- [x] Admin có thể chỉnh tất cả suggested fields trước khi lưu.
+- [x] Admin có thể lưu suggestion thành `draft` hoặc `pending`.
+- [x] Saved draft/pending không xuất hiện ở public feed.
+- [x] Activity chỉ xuất hiện public sau publish rõ ràng từ dashboard.
+- [x] Raw import/source record không xuất hiện public feed/detail.
+- [x] Nhắc đến điểm rèn luyện/tập huấn không tạo official score UI.
+- [x] Unit tests cover parser patterns.
+- [x] E2E cover paste -> review -> save draft/pending.
+- [x] Không crawler, scraping, Facebook API, AI parser, QR, evidence, payment, mobile app, hoặc complex RBAC.

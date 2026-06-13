@@ -1,0 +1,339 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Core — TDMU Blue (Stitch "Campus Buddy" Material Design 3 palette) */
+  --primary: #0055a5;              /* TDMU Blue — brand anchor */
+  --primary-strong: #003e7b;       /* Deeper blue for text-on-light emphasis */
+  --primary-container: #0f5fb8;    /* Lighter blue for hover/active */
+  --on-primary: #ffffff;
+  --on-primary-container: #ccdcff;
+
+  /* Surfaces — soft campus blue, easier on the eyes than pure white */
+  --background: #f4f8ff;
+  --background-slate: #f4f8ff;     /* Fallback neutral */
+  --surface: #f8f9ff;
+  --surface-white: #ffffff;
+  --surface-container: #e6eeff;
+  --surface-container-low: #eff4ff;
+  --surface-container-high: #dce9ff;
+  --surface-container-highest: #d3e4fe;
+
+  /* Text */
+  --foreground: #0d1c2e;           /* on-surface */
+  --on-surface: #0d1c2e;
+  --on-surface-variant: #455065;   /* slightly bluer muted text */
+
+  /* Card mapping */
+  --card: #ffffff;
+  --card-foreground: #0d1c2e;
+
+  /* Borders — blue-tinted hairlines */
+  --border: #d3deef;
+  --input: #cdd8ea;
+  --outline: #6b7689;
+  --outline-variant: #d3deef;
+
+  /* Muted elements */
+  --muted: #eff4ff;                /* surface-container-low */
+  --muted-foreground: #455065;     /* on-surface-variant */
+
+  /* Secondary — Bright Cyan (youthful interactive accent) */
+  --secondary: #00658d;
+  --secondary-container: #00adef;  /* TDMU bright cyan */
+  --on-secondary-container: #00374d;
+
+  /* Focus ring */
+  --ring: #0055a5;
+
+  /* Semantic accent palette (Stitch: fresh green / warm amber / coral / soft violet) */
+  --success: #1b8f5a;              /* fresh campus green — "Mở/Còn hạn" */
+  --success-foreground: #064e3b;
+  --success-surface: #e3f6ec;
+  --warning: #b8730a;              /* warm amber — "Sắp diễn ra/Sắp hết hạn" */
+  --warning-foreground: #78350f;
+  --warning-surface: #fdf0d9;
+  --coral: #c8492f;                /* coral — urgent/important */
+  --coral-surface: #fde6e1;
+  --violet: #6d4bb6;               /* soft violet — category variety */
+  --violet-surface: #ece5fb;
+  --danger: #c8492f;
+  --error: #ba1a1a;
+
+  /* Specific */
+  --tdmu-light-blue: #e0f2fe;
+
+  /* Spacing equivalents */
+  --spacing-stack-sm: 0.5rem;      /* 8px */
+  --spacing-stack-md: 1rem;        /* 16px */
+  --spacing-stack-lg: 1.5rem;      /* 24px */
+  --spacing-gutter: 1rem;
+  --spacing-margin-mobile: 1rem;
+  --spacing-margin-desktop: 2rem;
+  --spacing-container-max: 1280px;
+
+  /* Radius (Shape Consistency Lock — cards 16px, controls 8px) */
+  --radius-2xl: 16px;
+  --radius-xl: 12px;
+  --radius-lg: 8px;
+  --radius-md: 6px;
+  --radius-sm: 4px;
+
+  /* Soft ambient shadow tuned to the brand blue (Stitch elevation system) */
+  --shadow-soft: 0 1px 2px rgba(0, 85, 165, 0.06), 0 4px 16px rgba(0, 85, 165, 0.06);
+  --shadow-lift: 0 4px 10px rgba(0, 85, 165, 0.10), 0 12px 28px rgba(0, 85, 165, 0.10);
+}
+
+/* ─── Dark theme overrides ────────────────────────────────────────────────── */
+/* Applied when <html data-theme="dark"> is set by ThemeProvider / inline script */
+[data-theme="dark"] {
+  /* Core brand — keep text accents readable, move filled backgrounds deeper */
+  --primary: #2c79c6;
+  --primary-strong: #92b9e6;
+  --primary-container: #235d95;
+  --on-primary: #ffffff;
+  --on-primary-container: #d8e6f8;
+
+  /* Dark surfaces — deep navy, not pure black */
+  --background: #0d1621;
+  --background-slate: #0d1621;
+  --surface: #111d2e;
+  --surface-white: #192636;
+  --surface-container: #1a2b40;
+  --surface-container-low: #162337;
+  --surface-container-high: #1e3048;
+  --surface-container-highest: #233650;
+
+  /* Text */
+  --foreground: #dce8f8;
+  --on-surface: #dce8f8;
+  --on-surface-variant: #8fa8c8;
+
+  /* Card */
+  --card: #192636;
+  --card-foreground: #dce8f8;
+
+  /* Borders */
+  --border: #243549;
+  --input: #2a3f57;
+  --outline: #4a6480;
+  --outline-variant: #243549;
+
+  /* Muted */
+  --muted: #162337;
+  --muted-foreground: #8fa8c8;
+
+  /* Secondary */
+  --secondary: #3ab8e0;
+  --secondary-container: #1a7fad;
+  --on-secondary-container: #caeeff;
+
+  /* Focus ring */
+  --ring: #4d9de8;
+
+  /* Semantic accents — tone-shifted for dark bg readability */
+  --success: #34c97a;
+  --success-foreground: #c6f7e2;
+  --success-surface: #0d2e1d;
+  --warning: #f0b429;
+  --warning-foreground: #fef3c7;
+  --warning-surface: #2e1d06;
+  --coral: #f07060;
+  --coral-surface: #2e120d;
+  --violet: #9b78e8;
+  --violet-surface: #1e153a;
+  --danger: #f07060;
+  --error: #f28b82;
+
+  /* Specific */
+  --tdmu-light-blue: #0d2240;
+
+  /* Shadows on dark bg */
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.25);
+  --shadow-lift: 0 4px 10px rgba(0, 0, 0, 0.4), 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-strong: var(--primary-strong);
+  --color-primary-foreground: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-secondary: var(--secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-success-surface: var(--success-surface);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-warning-surface: var(--warning-surface);
+  --color-coral: var(--coral);
+  --color-coral-surface: var(--coral-surface);
+  --color-violet: var(--violet);
+  --color-violet-surface: var(--violet-surface);
+  --color-danger: var(--danger);
+  --color-error: var(--error);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  
+  --color-surface: var(--surface);
+  --color-surface-white: var(--surface-white);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  
+  --color-tdmu-light-blue: var(--tdmu-light-blue);
+
+  /* Radius mapping for Tailwind v4 theme */
+  --radius-2xl: var(--radius-2xl);
+  --radius-xl: var(--radius-xl);
+  --radius-lg: var(--radius-lg);
+  --radius-md: var(--radius-md);
+  --radius-sm: var(--radius-sm);
+
+  /* Typography mapping for Tailwind v4 inline theme */
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* color-scheme helps the browser style native controls (scrollbars, inputs) */
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Smooth theme color transitions — kept subtle, not flashy */
+  transition: background-color 0.2s ease, color 0.15s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* "Trái Dầu" campus motif — a subtle dipterocarp-seed watermark used very faintly
+   as a card / hero corner accent. Organic curves, low opacity, decorative only. */
+.tradau-motif {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg transform='rotate(180 60 60)' fill='none' stroke='%230055a5' stroke-width='2' stroke-linecap='round'%3E%3Cellipse cx='60' cy='44' rx='15' ry='20'/%3E%3Cpath d='M60 64 C60 84 48 104 40 116'/%3E%3Cpath d='M60 64 C60 84 72 104 80 116'/%3E%3Cpath d='M60 66 L60 112'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: 96px 96px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b9cbe6;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8ba6cc;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: #2a3f57;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: #3a5570;
+}
+
+/* Custom Typography Scale Utilities */
+.text-display-lg {
+  font-size: 3rem;
+  line-height: 3.5rem;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+.text-headline-lg {
+  font-size: 2rem;
+  line-height: 2.5rem;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+}
+.text-headline-lg-mobile {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+}
+.text-title-md {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+}
+.text-body-md {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+}
+.text-body-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+}
+.text-label-status {
+  font-size: 0.8125rem;
+  line-height: 1.125rem;
+  font-weight: 500;
+}
+.text-label-caps {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  text-transform: uppercase;
+}

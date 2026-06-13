@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Poster Ngày hội Sinh viên TDMU 2026</title>
+  <desc id="desc">Poster mẫu màu xanh dương cho hoạt động sinh viên.</desc>
+  <rect width="960" height="540" fill="#0f5fb8"/>
+  <rect x="52" y="52" width="856" height="436" rx="28" fill="#ffffff" opacity="0.94"/>
+  <circle cx="770" cy="150" r="76" fill="#e6f2ff"/>
+  <circle cx="838" cy="242" r="34" fill="#bae6fd"/>
+  <text x="92" y="150" fill="#0f172a" font-family="Arial, sans-serif" font-size="48" font-weight="700">Ngày hội Sinh viên</text>
+  <text x="92" y="210" fill="#0f5fb8" font-family="Arial, sans-serif" font-size="44" font-weight="700">TDMU 2026</text>
+  <text x="92" y="292" fill="#334155" font-family="Arial, sans-serif" font-size="26">Giao lưu CLB - Hoạt động cộng đồng</text>
+  <text x="92" y="350" fill="#475569" font-family="Arial, sans-serif" font-size="22">05/06/2026 · Sân trung tâm TDMU</text>
+  <rect x="92" y="398" width="250" height="52" rx="26" fill="#0f5fb8"/>
+  <text x="124" y="433" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="700">Có đăng ký</text>
+</svg>
