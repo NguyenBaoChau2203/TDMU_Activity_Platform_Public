@@ -50,13 +50,11 @@ uploads-private/
 *.local.csv
 *.local.xlsx
 
-# Private local workflow files
+# Private local notes and workflow directories
 docs/prompts/
 docs/agent/
-.agents/
-.codex/
-.agent/
-.kiro/
-.cursor/
-.codegraph/
+private-notes/
+local-workflow/
+internal-notes/
+*.local.md
 skills-lock.json
