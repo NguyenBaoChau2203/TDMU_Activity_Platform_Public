@@ -1,5 +1,7 @@
 # Specs
 
+> 💡 **Note for International Reviewers**: Detailed specifications and domain requirements are written in Vietnamese, as the application's target audience and operational context are specific to Thủ Dầu Một University (TDMU) in Vietnam.
+
 Specs define what agents may implement.
 
 Rule:

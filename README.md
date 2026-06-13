@@ -198,6 +198,14 @@ This is a **portfolio/MVP project** demonstrating a production-quality architect
 
 ---
 
+## Documentation & Specs
+
+Detailed architectural specifications, system designs, and feature rollouts are organized under the [/docs](docs) and [/specs](specs) directories.
+
+> 💡 **Note on Language**: While the main codebase, architectural overviews, and developer guides are presented in English, the detailed product specifications and internal audit logs are written in Vietnamese to align with the localized administrative and operational context of Thủ Dầu Một University (TDMU).
+
+---
+
 ## Author
 
 - **Nguyễn Bảo Châu**
