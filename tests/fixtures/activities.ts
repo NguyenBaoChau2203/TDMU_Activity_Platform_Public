@@ -23,9 +23,9 @@ export const activityFixtures: Activity[] = [
     id: "activity-002",
     slug: "workshop-ai-cho-sinh-vien-it",
     title: "Workshop AI cho sinh viên IT",
-    summary: "Buổi chia sẻ nhập môn về AI agent, prompt workflow và ứng dụng trong học tập.",
+    summary: "Buổi chia sẻ nhập môn về ứng dụng công cụ số, kỹ năng số và ứng dụng trong học tập.",
     description:
-      "Workshop dành cho sinh viên quan tâm đến AI agent và cách ứng dụng vào học tập, nghiên cứu, làm đồ án.",
+      "Workshop dành cho sinh viên quan tâm đến kỹ năng số và cách ứng dụng công cụ vào học tập, nghiên cứu, làm đồ án.",
     organizationId: "org-it-faculty",
     categoryId: "cat-workshop",
     facultyId: "faculty-it",

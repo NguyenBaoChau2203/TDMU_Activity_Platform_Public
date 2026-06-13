@@ -54,7 +54,7 @@ Costs:
 
 - More setup, more deployment surfaces, more auth coordination.
 - More complexity for a solo developer.
-- More places where AI agents can drift or duplicate logic.
+- More complexity for a solo developer and harder to keep logic consistent across services.
 
 Best use later:
 
@@ -74,7 +74,7 @@ Why it fits:
 - PostgreSQL makes filtering, reporting, joins, and future exports easier.
 - Row Level Security can express admin, organization, and student access rules.
 - Auth and Storage are integrated enough for MVP.
-- SQL schema is easier for AI agents to inspect and reason about than loosely shaped NoSQL collections.
+- SQL schema is explicit, relational, and straightforward to query with tools and scripts.
 
 Risks:
 
@@ -96,7 +96,7 @@ Costs for this project:
 
 - Activity data has many relationships.
 - Complex filters and reporting can become awkward in NoSQL.
-- Data model drift is more likely if agents create ad hoc document structures.
+- Data model drift is more likely when features create ad hoc document structures.
 
 Firebase could work, but Supabase is a better match for event discovery plus future registrations, check-ins, and evidence workflows.
 
@@ -109,7 +109,7 @@ Recommended default for MVP with Next.js.
 Strengths:
 
 - Smooth Next.js deployment.
-- Preview deployments are useful for AI-agent and human review.
+- Preview deployments are useful for code review and QA.
 - Simple environment variable management.
 - Good fit for public pages plus admin dashboard.
 

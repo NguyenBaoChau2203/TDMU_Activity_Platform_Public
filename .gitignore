@@ -12,7 +12,6 @@ playwright-report/
 test-results/
 .playwright-results/
 output/
-next-env.d.ts
 
 # Environment and secrets
 .env
@@ -51,7 +50,7 @@ uploads-private/
 *.local.csv
 *.local.xlsx
 
-# AI agent workflow files (not for public)
+# Private local workflow files
 docs/prompts/
 docs/agent/
 .agents/

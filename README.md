@@ -46,7 +46,7 @@ This project serves as a portfolio demonstration of a full-stack Next.js + Supab
 
 ### Admin / Organizer Portal
 - **Manual activity management** – create, edit, and publish activities via a full-featured form
-- **Fanpage post screening** – paste fanpage post content and review AI-suggested fields before manually publishing
+- **Fanpage post screening** – paste fanpage post content and review rule-based screening results (title, dates, links) before manually publishing
 - **Evidence review** – list student-uploaded evidence, open files via short-lived signed URLs, and record review status and internal notes
 - **Organization and taxonomy management** – manage faculties, organizations, categories, and tags
 
@@ -132,7 +132,7 @@ Run the full validation suite before committing or deploying:
 ```bash
 pnpm typecheck      # TypeScript type checking
 pnpm lint           # ESLint
-pnpm test           # Unit tests (Vitest) — 122 tests, 19 files
+pnpm test           # Unit tests (Vitest) — 224 tests, 33 files
 pnpm build          # Next.js production build
 pnpm test:e2e       # Playwright end-to-end tests — 36 tests (Chromium + mobile-Chrome)
 pnpm supabase:smoke # Local DB/RLS/storage smoke assertions (requires Docker)

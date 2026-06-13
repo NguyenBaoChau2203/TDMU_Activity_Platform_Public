@@ -18,7 +18,7 @@
 
 Goal:
 
-- Establish project decisions, structure, and agent-safe working rules before application code starts.
+- Establish project decisions, structure, and working rules before application code starts.
 
 Features:
 
@@ -27,7 +27,7 @@ Features:
 - Create architecture and database drafts.
 - Create design-system brief.
 - Create first implementation spec for public activity feed.
-- Define validation checklist and prompt-log format.
+- Define validation checklist and changelog format.
 
 Non-goals:
 
@@ -43,7 +43,7 @@ Acceptance criteria:
 - MVP scope is explicitly bounded.
 - Tech stack decision is documented.
 - Database draft exists.
-- AI-agent workflow rules exist.
+- Developer workflow rules exist.
 - Phase 1 spec is ready before code begins.
 
 Validation checklist:
@@ -53,7 +53,7 @@ Validation checklist:
 - No application code changed.
 - No secrets or generated files added.
 
-Suggested AI agent task size:
+Suggested task size:
 
 - 1 to 3 documents per task, or one spec per task.
 
@@ -98,7 +98,7 @@ Validation checklist:
 - Playwright test covers feed-to-detail navigation.
 - Desktop and mobile screenshots reviewed.
 
-Suggested AI agent task size:
+Suggested task size:
 
 - One page, component group, or data fixture per task.
 
@@ -143,7 +143,7 @@ Validation checklist:
 - RLS policies are reviewed if Supabase is connected.
 - Playwright test covers admin create to public visibility.
 
-Suggested AI agent task size:
+Suggested task size:
 
 - One admin screen or one server/database workflow per task.
 
@@ -189,7 +189,7 @@ Validation checklist:
 - Source import records are not publicly readable.
 - Playwright test covers paste, review, create draft.
 
-Suggested AI agent task size:
+Suggested task size:
 
 - One parser rule group or one review UI step per task.
 
@@ -235,7 +235,7 @@ Validation checklist:
 - Lint, type check, build pass.
 - Playwright tests cover organization submit and admin approve.
 
-Suggested AI agent task size:
+Suggested task size:
 
 - One role workflow or one dashboard screen per task.
 
@@ -274,7 +274,7 @@ Validation checklist:
 - Playwright test covers login, save, view saved list.
 - Privacy review completed.
 
-Suggested AI agent task size:
+Suggested task size:
 
 - One student account feature per task.
 
@@ -331,7 +331,7 @@ Validation checklist:
 - Privacy review completed.
 - Playwright test covers register, view registrations, self-mark attended, upload/delete evidence (mock/demo session).
 
-Suggested AI agent task size:
+Suggested task size:
 
 - One registration or one evidence workflow per task.
 
@@ -343,7 +343,7 @@ Status:
 - Spec lives at `specs/007-evidence-review-training-point-support/`.
 - Implemented scope is intentionally narrow: reviewer list, review status, internal notes, and reviewer read-only signed URL access.
 - Reference-point support was removed from active scope on 2026-06-08 so students do not focus on point-like signals.
-- Validation after product vision audit/hardening: `pnpm typecheck` pass, `pnpm lint` pass, `pnpm test` 122/122 pass, `pnpm build` pass, `pnpm test:e2e` 36/36 pass, and `pnpm supabase:smoke` pass after cleanup and hardening migrations.
+- Validation after product vision audit/hardening: `pnpm typecheck` pass, `pnpm lint` pass, `pnpm test` 224/224 pass, `pnpm build` pass, `pnpm test:e2e` 36/36 pass, and `pnpm supabase:smoke` pass after cleanup and hardening migrations.
 
 Goal:
 
@@ -385,7 +385,7 @@ Validation checklist:
 - Privacy review completed.
 - Manual review of all user-facing wording.
 
-Suggested AI agent task size:
+Suggested task size:
 
 - Future changes should stay similarly small: one review workflow or one RLS policy group per task.
 
@@ -428,7 +428,7 @@ Validation checklist:
 - Parser tests cover representative sources.
 - Human review flow tested.
 
-Suggested AI agent task size:
+Suggested task size:
 
 - One source type, parser rule group, or worker function per task.
 

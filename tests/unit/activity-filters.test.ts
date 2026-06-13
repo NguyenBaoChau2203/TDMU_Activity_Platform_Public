@@ -170,7 +170,7 @@ describe("activity filters", () => {
       activityFixtures,
       {
         ...DEFAULT_FILTERS,
-        query: "AI agent",
+        query: "kỹ năng số",
       },
       DEMO_REFERENCE_DATE,
     );
