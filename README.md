@@ -1,6 +1,14 @@
-# TDMU Activity Platform
+# 🚀 TDMU Activity Platform - Student Activity Discovery & Registration Portal
 
-> A student-facing activity discovery platform for Thủ Dầu Một University (TDMU), built with Next.js, Supabase, and TypeScript.
+> A student-facing activity discovery and registration platform for Thủ Dầu Một University (TDMU), built with Next.js, Supabase, and TypeScript.
+
+![Next.js](https://img.shields.io/badge/next.js-v16.2-black?style=flat-square&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/typescript-v6.0-blue?style=flat-square&logo=typescript)
+![Supabase](https://img.shields.io/badge/supabase-v2.107-3ECF8E?style=flat-square&logo=supabase)
+![PostgreSQL](https://img.shields.io/badge/postgresql-v17-4169E1?style=flat-square&logo=postgresql)
+![Tailwind CSS](https://img.shields.io/badge/tailwindcss-v4.3-38B2AC?style=flat-square&logo=tailwindcss)
+![Vitest](https://img.shields.io/badge/vitest-unit_tests-6E9F18?style=flat-square&logo=vitest)
+![Playwright](https://img.shields.io/badge/playwright-E2E_tests-2EAD33?style=flat-square&logo=playwright)
 
 ---
 
