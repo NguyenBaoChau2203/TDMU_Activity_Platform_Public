@@ -1,0 +1,15 @@
+# Force LF line endings for all text files in the repository.
+# This ensures tests that rely on string matching in SQL/TS files
+# work consistently across Windows and Unix-like systems.
+
+* text=auto eol=lf
+
+# Explicitly mark binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.svg text eol=lf
+*.ico binary
+*.woff binary
+*.woff2 binary
